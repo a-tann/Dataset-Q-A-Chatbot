@@ -1,0 +1,16 @@
+# Core dependencies for Dataset Q&A Chatbot
+
+# Data handling (using newer version with pre-built Windows wheels)
+pandas>=2.2.0
+
+# API requests
+requests>=2.31.0
+
+# Environment variables (for API keys)
+python-dotenv>=1.0.0
+
+# Optional: OpenAI SDK (easier than using requests directly)
+openai>=1.12.0
+
+# Optional: Anthropic SDK (for Claude API)
+anthropic>=0.18.0
